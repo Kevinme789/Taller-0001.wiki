@@ -34,13 +34,13 @@
     ![La instalación finalizo](https://github.com/Kevinme789/Taller-0001/blob/main/completa_java.png?raw=true)
 
 ### Instalación de NetBeans
- 1. Nos dirigimos a la página oficial de Apache NetBeans https://www.apache.org/dyn/closer.cgi/netbeans/netbeans/12.1/netbeans-12.1-bin.zip
+ 1. Nos dirigimos a la página oficial de Apache NetBeans https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe
 
-    ![Nos dirigimos a la pagina oficial de Apache NetBeans](https://github.com/Kevinme789/Taller-0001/blob/main/apache.png?raw=true)
+    ![Nos dirigimos a la pagina oficial de Apache NetBeans](https://github.com/Kevinme789/Taller-0001/blob/main/apachepagina.png?raw=true)
 
  2. El archivo se empezará a descargar y esperamos que se complete
 
-    ![El archivo se empezara a descargar y esperamos que se complete](https://github.com/Kevinme789/Taller-0001/blob/main/descarganetbeans.png?raw=true)
+    ![El archivo se empezara a descargar y esperamos que se complete](https://github.com/Kevinme789/Taller-0001/blob/main/descarganet.png?raw=true)
 ## Instalación de Lenguaje Python
 ### Instalación de Python
 ### Instalación de Sublime Text
