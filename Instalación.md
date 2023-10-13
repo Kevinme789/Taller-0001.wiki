@@ -41,6 +41,26 @@
  2. El archivo se empezará a descargar y esperamos que se complete
 
     ![El archivo se empezara a descargar y esperamos que se complete](https://github.com/Kevinme789/Taller-0001/blob/main/descarganet.png?raw=true)
+
+ 3. Una vez abierto presionamos next
+
+    ![Una vez abierto presionamos next](https://github.com/Kevinme789/Taller-0001/blob/main/nextbeans1.png?raw=true)
+   
+    ![Una vez abierto presionamos next](https://github.com/Kevinme789/Taller-0001/blob/main/nextbeans2.png?raw=true)
+
+ 4. NetBeans buscara automaticamente la carpeta de Java que instalamos anteriormente
+
+    ![NetBeans buscara automaticamente la carpeta de Java que instalamos anteriormente](https://github.com/Kevinme789/Taller-0001/blob/main/javabeans.png?raw=true)
+
+ 5. Presionamos en instalar
+    
+    ![NetBeans buscara automaticamente la carpeta de Java que instalamos anteriormente](https://github.com/Kevinme789/Taller-0001/blob/main/javabeans1.png?raw=true)
+
+
+
+
+
+
 ## Instalación de Lenguaje Python
 ### Instalación de Python
 ### Instalación de Sublime Text
