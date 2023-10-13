@@ -2,13 +2,36 @@
 ## Instalación de Lenguaje Java
 ### Instalación de Java
  1. Nos dirigimos a la página oficial de Java en el apartado de descargas: https://www.oracle.com/java/technologies/downloads/
+
+    ![Nos dirigimos a la página oficial de Java en el apartado de descargas](https://github.com/Kevinme789/Taller-0001/blob/main/Sitio_Java.png?raw=true)
+
  2. Seleccionamos el sistema operativo Windows y el paquete de instalación **x64 Installer**
+
+    ![Seleccionamos el sistema operativo Windows y el paquete de instalación](https://github.com/Kevinme789/Taller-0001/blob/main/sistema_operativo.png?raw=true)
+
  3. El archivo se empezará a descargar y esperamos que se complete
+
+    ![El archivo se empezará a descargar y esperamos que se complete](https://github.com/Kevinme789/Taller-0001/blob/main/descarga.png?raw=true)
+
  4. Abrimos el archivo y presionamos next
+
+    ![Abrimos el archivo y presionamos next](https://github.com/Kevinme789/Taller-0001/blob/main/next.png?raw=true)
+
  5. Seleccionaremos en que ubicación queremos que se descargue Java
+
+   ![Seleccionaremos en que ubicación queremos que se descargue Java](https://github.com/Kevinme789/Taller-0001/blob/main/en_que_Carpeta_se_guarda.png?raw=true)
+
  6. Una vez seleccionado presionamos next
+
+    ![Una vez seleccionado presionamos next](https://github.com/Kevinme789/Taller-0001/blob/main/seleccionamos_de_nuevo_next.png?raw=true)
+
  7. Esperamos que se complete la carga
+
+    ![Esperamos que se complete la carga](https://github.com/Kevinme789/Taller-0001/blob/main/carga.png?raw=true)
+
  8. La instalación finalizo
+    
+    ![La instalación finalizo](https://github.com/Kevinme789/Taller-0001/blob/main/completa_java.png?raw=true)
 
 ### Instalación de NetBeans
 ## Instalación de Lenguaje Python
