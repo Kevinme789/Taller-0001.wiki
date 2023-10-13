@@ -54,7 +54,11 @@
 
  5. Presionamos en instalar
     
-    ![NetBeans buscara automaticamente la carpeta de Java que instalamos anteriormente](https://github.com/Kevinme789/Taller-0001/blob/main/javabeans1.png?raw=true)
+    ![Presionamos en instalar](https://github.com/Kevinme789/Taller-0001/blob/main/javabeans1.png?raw=true)
+
+ 6. Finaliza instalación
+
+    ![Finaliza instalacion](https://github.com/Kevinme789/Taller-0001/blob/main/finalinstalacion.png?raw=true)
 
 
 
