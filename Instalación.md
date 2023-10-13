@@ -19,7 +19,7 @@
 
  5. Seleccionaremos en que ubicación queremos que se descargue Java
 
-   ![Seleccionaremos en que ubicación queremos que se descargue Java](https://github.com/Kevinme789/Taller-0001/blob/main/en_que_Carpeta_se_guarda.png?raw=true)
+    ![Seleccionaremos en que ubicación queremos que se descargue Java](https://github.com/Kevinme789/Taller-0001/blob/main/en_que_Carpeta_se_guarda.png?raw=true)
 
  6. Una vez seleccionado presionamos next
 
