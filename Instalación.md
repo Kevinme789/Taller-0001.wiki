@@ -85,7 +85,7 @@
 
     ![Nos dirigimos a la página oficial de Sublime Text en el apartado de descarga](https://github.com/Kevinme789/Taller-0001/blob/main/sublime.png?raw=true)
 
- 2. Descargamos la version para Windows
+ 2. Descargamos la versión para Windows
 
     ![Descargamos la version para Windows](https://github.com/Kevinme789/Taller-0001/blob/main/sublime2.png?raw=true)
 
@@ -97,7 +97,7 @@
 
     ![Presionamos en instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime4.png?raw=true)
 
- 5. Finalizo la instalación
+ 5. Finalizó la instalación
 
     ![Finalizo la instalación](https://github.com/Kevinme789/Taller-0001/blob/main/sublime5.png?raw=true)
 
