@@ -105,3 +105,7 @@
 
     ![Finalizo la instalación](https://github.com/Kevinme789/Taller-0001/blob/main/sublime5.png?raw=true)
 
+### _Verificamos que Python y SublimeText se encuentran instalados correctamente_
+
+ ![Verificando](https://github.com/Kevinme789/Taller-0001/blob/main/sublimeverificacion.png?raw=true)
+
