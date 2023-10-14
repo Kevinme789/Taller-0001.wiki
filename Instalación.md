@@ -83,20 +83,21 @@
 
  1. Nos dirigimos a la página oficial de Sublime Text en el apartado de descargas:https://www.sublimetext.com/download
 
-    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime.png?raw=true)
+    ![Nos dirigimos a la página oficial de Sublime Text en el apartado de descarga](https://github.com/Kevinme789/Taller-0001/blob/main/sublime.png?raw=true)
 
  2. Descargamos la version para Windows
 
-    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime2.png?raw=true)
+    ![Descargamos la version para Windows](https://github.com/Kevinme789/Taller-0001/blob/main/sublime2.png?raw=true)
 
  3. Verificamos la ubicación de instalación y presionamos next
 
-    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime3.png?raw=true)
+    ![Verificamos la ubicación de instalación y presionamos next](https://github.com/Kevinme789/Taller-0001/blob/main/sublime3.png?raw=true)
 
  4. Presionamos en instalar
 
-    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime4.png?raw=true)
+    ![Presionamos en instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime4.png?raw=true)
 
  5. Finalizo la instalación
-    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime5.png?raw=true)
+
+    ![Finalizo la instalación](https://github.com/Kevinme789/Taller-0001/blob/main/sublime5.png?raw=true)
 
