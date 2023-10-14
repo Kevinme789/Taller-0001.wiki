@@ -34,7 +34,7 @@
     ![La instalación finalizo](https://github.com/Kevinme789/Taller-0001/blob/main/completa_java.png?raw=true)
 
 ### Instalación de NetBeans
- 1. Nos dirigimos a la página oficial de Apache NetBeans https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe
+ 1. Nos dirigimos a la página oficial de Apache NetBeans: https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe
 
     ![Nos dirigimos a la pagina oficial de Apache NetBeans](https://github.com/Kevinme789/Taller-0001/blob/main/apachepagina.png?raw=true)
 
@@ -63,7 +63,7 @@
 ## Instalación de Lenguaje Python
 ### Instalación de Python
 
- 1. Nos dirigimos a la página oficial de Java en el apartado de descargas: https://www.python.org/downloads/windows/
+ 1. Nos dirigimos a la página oficial de Python en el apartado de descargas: https://www.python.org/downloads/windows/
 
     ![Nos dirigimos a la pagina oficial de Java en el apartado de descargas](https://github.com/Kevinme789/Taller-0001/blob/main/python1.png?raw=true)
 
@@ -80,3 +80,23 @@
     ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/pathpython2.png?raw=true)
 
 ### Instalación de Sublime Text
+
+ 1. Nos dirigimos a la página oficial de Sublime Text en el apartado de descargas:https://www.sublimetext.com/download
+
+    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime.png?raw=true)
+
+ 2. Descargamos la version para Windows
+
+    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime2.png?raw=true)
+
+ 3. Verificamos la ubicación de instalación y presionamos next
+
+    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime3.png?raw=true)
+
+ 4. Presionamos en instalar
+
+    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime4.png?raw=true)
+
+ 5. Finalizo la instalación
+    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/sublime5.png?raw=true)
+
