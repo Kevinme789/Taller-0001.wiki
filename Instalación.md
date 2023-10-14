@@ -77,6 +77,6 @@
 
  4. Procedemos a instalar y a finalizar
 
-    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/installpython2.png?raw=true)
+    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/pathpython2.png?raw=true)
 
 ### Instalación de Sublime Text
