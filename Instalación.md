@@ -60,11 +60,23 @@
 
     ![Finaliza instalacion](https://github.com/Kevinme789/Taller-0001/blob/main/finalinstalacion.png?raw=true)
 
-
-
-
-
-
 ## Instalación de Lenguaje Python
 ### Instalación de Python
+
+ 1. Nos dirigimos a la página oficial de Java en el apartado de descargas: https://www.python.org/downloads/windows/
+
+    ![Nos dirigimos a la pagina oficial de Java en el apartado de descargas](https://github.com/Kevinme789/Taller-0001/blob/main/linkpython.png?raw=true)
+
+ 2. Descargamos la ultima versión de Python
+
+    ![Descargamos la ultima version de Python](https://github.com/Kevinme789/Taller-0001/blob/main/python.png?raw=true)
+
+ 3. Marcaremos la segunda casilla para que python se incluya en el PATH
+
+    ![Marcaremos la segunda casilla para que python se incluya en el PATH](https://github.com/Kevinme789/Taller-0001/blob/main/installpython1.png?raw=true)
+
+ 3. Procedemos a instalar y a finalizar
+
+    ![Procedemos a instalar](https://github.com/Kevinme789/Taller-0001/blob/main/installpython2.png?raw=true)
+
 ### Instalación de Sublime Text
