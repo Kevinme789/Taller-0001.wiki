@@ -60,6 +60,10 @@
 
     ![Finaliza instalacion](https://github.com/Kevinme789/Taller-0001/blob/main/finalinstalacion.png?raw=true)
 
+### Verificamos que Java y NetBeans se encuentran instalados correctamente:
+
+    ![Hola mundo](https://github.com/Kevinme789/Taller-0001/blob/main/hola_mundo1.png?raw=true)
+
 ## Instalación de Lenguaje Python
 ### Instalación de Python
 
